@@ -167,6 +167,7 @@ How well calibrated is the model? If it says 70% risk, are about 70% of those pa
 ```
 Wir wollen keine Kranken übersehen. Wähle einen Schwellenwert mit Sensitivität ≥ 90 % und zeige, was das für die Spezifität bedeutet.
 ---
+```
 
 ## Block 4: Eine Web-App bauen (35–50 min)
 
