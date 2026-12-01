@@ -12,18 +12,6 @@
 
 ---
 
-## Zeitplan auf einen Blick
-
-| Zeit | Block | Inhalt | 
-|---|---|---|---|
-| 0–7 | 1 | Ankommen, Setup-Check, Recap |
-| 7–20 | 2 | Datensatz erkunden + selbst prüfen |
-| 20–35 | 3 | Vorhersagemodell + kritisch nachfragen |
-| 35–50 | 4 | Web-App bauen und testen |
-| 50–60 | 5 | Reflexion und Abschluss | 
-
----
-
 ## Block 1: Ankommen und Setup-Check (0–7 min)
 
 ### Recap 
@@ -57,8 +45,6 @@ Im OpenCode-Fenster `/models` → bereitgestelltes Modell wählen, dann:
 Sag in einem Satz, welches Modell du bist, und erstelle eine Datei hello.txt mit dem Inhalt "Setup funktioniert".
 ```
 
-> **Handzeichen-Check:** „Wer sieht `hello.txt`?“ – Wer nicht: sofort zu einem Nachbarteam setzen. Fehlersuche nur in den Minuten 7–20 nebenbei, nicht für die ganze Gruppe.
-
 **Wichtig für heute:** Die ganze Sitzung bleibt in **einer** OpenCode-Session. Der Agent erinnert sich an alles, was vorher passiert ist – das brauchen wir für Modell und App.
 
 **Bedienung:**
@@ -77,12 +63,6 @@ Sag in einem Satz, welches Modell du bist, und erstelle eine Datei hello.txt mit
 
 ### Kontext (2 min)
 
-> **Sagen:** „Wir arbeiten mit dem Cleveland-Datensatz von 1988: 303 Patient:innen, die zur Koronarangiographie überwiesen wurden. Zielgröße ist, ob eine Stenose über 50 % vorliegt. Die Datei hat keine Kopfzeile, fehlende Werte sind mit Fragezeichen markiert.“
-
-Spaltentabelle aus der letzten Sitzung (08_Vibe-Coding.md, Part 3) kurz einblenden, **nicht** vorlesen.
-
-**Frage ans Plenum (30 Sekunden):** „Wer wird zur Koronarangiographie überwiesen? Was heißt das für ein Modell, das wir später auf die Allgemeinbevölkerung anwenden wollen?“ → Selektionsbias, hohe Vortestwahrscheinlichkeit. Antwort nur kurz einsammeln, wir kommen in Block 5 darauf zurück.
-
 ### Übung 2a: Eigener Prompt (5 min)
 
 **Aufgabe:** Schreiben Sie *selbst* einen Prompt, der den Datensatz herunterlädt und Ihnen einen Überblick gibt. Gerne auf Deutsch.
@@ -94,8 +74,6 @@ Hilfsfragen (projizieren):
 - Woher soll der Agent wissen, was die Spalten bedeuten?
 - Was soll er speichern (Plots, Tabellen, Skript)?
 - In welcher Sprache und wie ausführlich soll er antworten?
-
-> **Beobachten lassen (während der Agent arbeitet):** „Schauen Sie aufs Terminal: Wann liest er eine Webseite? Wann schreibt er eine Datei? Gibt es eine Fehlermeldung, die er selbst repariert? Das ist die Schleife von der Tafel.“
 
 **Checkpoint-Prompt** (wer nach 3 Minuten keinen eigenen hat):
 
